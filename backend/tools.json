@@ -1,0 +1,8 @@
+[
+  {"id": 1, "name": "Docker", "category": "Containers", "description": "Package apps and their dependencies into portable containers"},
+  {"id": 2, "name": "Kubernetes", "category": "Orchestration", "description": "Schedule and scale containers across a cluster"},
+  {"id": 3, "name": "Terraform", "category": "Infrastructure as Code", "description": "Provision cloud resources from declarative config files"},
+  {"id": 4, "name": "Ansible", "category": "Configuration Management", "description": "Configure servers with agentless YAML playbooks"},
+  {"id": 5, "name": "Nginx", "category": "Web Server", "description": "Reverse proxy, load balancer and static file server"},
+  {"id": 6, "name": "Trivy", "category": "Security", "description": "Scan images, dependencies and IaC for vulnerabilities"}
+]
