@@ -1,0 +1,8 @@
+[Unit]
+Description=Meilisearch nightly snapshot backup
+Requires=meilisearch.service
+After=meilisearch.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/meili-backup.sh
